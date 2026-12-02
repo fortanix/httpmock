@@ -20,6 +20,6 @@
     "typescript": "^5.4.4"
   },
   "devDependencies": {
-    "handlebars": "^4.7.8"
+    "handlebars": "^4.7.10"
   }
 }
